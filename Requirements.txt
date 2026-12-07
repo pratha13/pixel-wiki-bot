@@ -1,6 +1,0 @@
-flask
-gunicorn
-requests
-beautifulsoup4
-numpy
-faiss-cpu
